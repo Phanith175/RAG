@@ -1,0 +1,78 @@
+
+# ==========================
+# Core LangChain Packages
+# ==========================
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+langchain-huggingface
+langchain-mistralai
+
+# ==========================
+# LLM Provider
+# ==========================
+mistralai
+
+# ==========================
+# Embedding Models
+# ==========================
+sentence-transformers
+transformers
+torch
+
+# ==========================
+# Vector Databases
+# ==========================
+faiss-cpu
+chromadb
+
+# ==========================
+# Document Loaders
+# ==========================
+pypdf
+pymupdf
+unstructured
+python-docx
+beautifulsoup4
+lxml
+
+# ==========================
+# Environment Variables
+# ==========================
+python-dotenv
+
+# ==========================
+# Tokenization
+# ==========================
+tiktoken
+
+# ==========================
+# Data Handling
+# ==========================
+numpy
+pandas
+
+# ==========================
+# API Development
+# ==========================
+fastapi
+uvicorn
+
+# ==========================
+# Validation
+# ==========================
+pydantic
+
+# ==========================
+# Utilities
+# ==========================
+requests
+httpx
+tqdm
+
+# ==========================
+# Jupyter (Optional)
+# ==========================
+jupyter
+ipykernel
